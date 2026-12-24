@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Tap Legends: Pixel Realms",
+    "slug": "tap-legends-pixel-realms",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.taplegendspixelrealms"
+    },
+    "android": {
+      "package": "com.example.taplegendspixelrealms"
+    },
+    "plugins": [
+      "@react-native-async-storage/async-storage"
+    ]
+  }
+}
